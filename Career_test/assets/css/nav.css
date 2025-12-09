@@ -1,0 +1,96 @@
+/* Navbar Styles */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1050;
+    background-color: #008037;
+    backdrop-filter: blur(5px);
+    transition: background-color 0.3s ease-in-out;
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+}
+
+/* Brand (Logo Text) */
+.navbar .navbar-brand {
+    color: white;
+    font-weight: 700;
+    font-size: 1.25rem;
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+
+/* Scroll Effect */
+.navbar.scrolled {
+    background-color: #008037;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar.scrolled .nav-link {
+    color: white;
+}
+
+.navbar.scrolled .navbar-brand {
+    color: white;
+}
+
+/* Navbar Links */
+.navbar-light .nav-link {
+    color: white;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+
+.navbar-light .nav-link:hover {
+    color: #00ff3c;
+}
+
+/* Home, About, and Menu Alignment */
+#navButtons {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-nav {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+/* Menu Toggle */
+.menu-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 15px;
+    width: 36px;
+    height: 36px;
+}
+
+/* Menu Logo */
+.menu-logo {
+    width: 100%;
+    height: auto;
+    max-width: 28px;
+    max-height: 28px;
+    transition: transform 0.3s ease;
+}
+
+.menu-toggle:hover .menu-logo {
+    transform: scale(1.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #navButtons {
+        flex-direction: row;
+    }
+
+    .navbar-nav {
+        gap: 10px;
+    }
+}

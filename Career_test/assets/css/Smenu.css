@@ -1,0 +1,78 @@
+/* Sliding Menu Styles */
+.sliding-menu {
+    position: fixed;
+    top: 60px; /* Leave space for navbar */
+    right: -300px; /* Hidden off-screen initially */
+    width: 300px; /* Fixed width for sliding menu */
+    height: calc(100% - 60px); /* Full height minus navbar */
+    backdrop-filter: blur(5px);
+    background-color: #008037; /* Default background */
+    color: white;
+    padding: 20px;
+    transition: background-color 0.3s ease-in-out, right 0.3s ease-in-out;
+    z-index: 1060;
+}
+
+/* Active State */
+.sliding-menu.active {
+    right: 0;
+}
+
+/* Scroll Effect */
+.sliding-menu.scrolled {
+    background-color: #008037; /* Match navbar scroll color */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Adjusted Link Colors */
+.sliding-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 50px 0;
+}
+
+.sliding-menu ul li {
+    margin-bottom: 20px;
+}
+
+.sliding-menu ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.sliding-menu ul li a:hover {
+    color: #00ff3c; /* Lighter green on hover */
+}
+
+/* Adjusted Link Colors on Scroll */
+.sliding-menu.scrolled ul li a {
+    color: white;
+}
+
+.sliding-menu.scrolled ul li a:hover {
+    color: #34d058; /* Brighter green on hover */
+}
+
+/* Logo Container */
+.logo-container {
+    display: flex;
+    justify-content: center; /* Center the logo horizontally */
+    align-items: center;
+    margin-bottom: 20px; /* Space below the logo */
+    padding-top: 10px; /* Add padding to separate it from the top edge */
+}
+
+/* Centered Logo in Sliding Menu */
+.menu-logo-centered {
+    width: 80px; /* Adjust logo width */
+    height: auto; /* Maintain aspect ratio */
+    max-width: 100px; /* Prevent the logo from being too large */
+    max-height: 100px; /* Constrain height if needed */
+    transition: transform 0.3s ease; /* Smooth hover effect */
+}
+
+.menu-logo-centered:hover {
+    transform: scale(1.1); /* Slight zoom effect on hover */
+}

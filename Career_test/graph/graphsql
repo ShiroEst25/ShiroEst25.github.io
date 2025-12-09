@@ -1,0 +1,38 @@
+CAREER_TEST
+├── .vscode
+│   └── settings.json
+├── assets
+│   ├── css
+│   │   ├── nav.css
+│   │   ├── Smenu.css
+│   │   ├── styles.css
+│   │   └── test_results.css
+│   ├── images
+│   │   ├── AccLogo.png
+│   │   ├── apple-icon.png
+│   │   ├── bg.jpg
+│   │   ├── bg1.jpg
+│   │   ├── bg2.jpg
+│   │   ├── bg3.jpg
+│   │   ├── Courses.png
+│   │   ├── favicon.png
+│   │   ├── menu.png
+│   │   └── open-menu.png
+│   └── js
+│       ├── menuControl.js
+│       ├── scroll.js
+│       ├── Smenu.js
+│       └── test.js
+├── graph
+│   └── graphql
+├── includes
+│   └── db.php
+├── sql
+│   └── career_checker.sql
+├── career_test.php
+├── home.php
+├── index.php
+├── login.php
+├── logout.php
+├── register.php
+└── results.php

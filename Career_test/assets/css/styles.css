@@ -1,0 +1,166 @@
+/* General Body Styles */
+body {
+    background: url('../images/bg2.jpg') no-repeat center center fixed; /* Unified background */
+    background-size: cover; /* Ensure the image covers the viewport */
+    font-family: Arial, sans-serif; /* Retain original font style */
+}
+
+/* Intro Section */
+.intro-section {
+    background: url('../images/bg2.jpg') no-repeat center center fixed; /* Same image as body */
+    background-size: cover;
+    position: relative;
+    height: 100vh; /* Full viewport height */
+    text-align: center; /* Center the text horizontally */
+    padding-top: 15%; /* Move text upwards with padding */
+}
+
+.intro-section .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Dark overlay for readability */
+    z-index: 1;
+}
+
+.intro-section h1, .intro-section p {
+    z-index: 2;
+    position: relative;
+    color: white; /* Ensures text contrast */
+}
+
+.intro-section h1 {
+    font-size: 5.8rem; /* Larger title */
+}
+
+/* Test Section Styles */
+#test-section {
+    padding: 50px 0; /* Adjust spacing around the section */
+    background-color: white; /* White background */
+    color: black; /* Text color for readability */
+}
+
+/* Text Container */
+#test-section .text-container {
+    padding: 20px;
+}
+
+#test-section h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: black; /* Text color for the heading */
+}
+
+#test-section p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    color: black;
+}
+
+/* Button Styles */
+.custom-start-btn {
+    background-color: #008037!important; /* or whatever color you like */
+    color: white !important;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.custom-start-btn:hover {
+    background-color: #34d058 !important;
+    transform: scale(1.05);
+}
+
+
+/* Image Styling */
+.test-logo-right {
+    width: 100%; /* Make the image responsive */
+    max-width: 280px; /* Constrain the maximum width */
+    height: auto; /* Maintain aspect ratio */
+    transition: transform 0.3s ease; /* Smooth hover effect */
+}
+
+.test-logo-right:hover {
+    transform: scale(1.1); /* Slight zoom effect on hover */
+}
+
+
+/* About Section */
+.about-section {
+    background-color: #f8f9fa; /* Light background for clean visibility */
+    color: #333; /* Dark text for contrast */
+    padding: 50px 0; /* Extra padding for spaciousness */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3) !important; /* Subtle shadow for depth */
+    border-radius: 8px; /* Rounded edges for smooth design */
+}
+
+.about-section h2 {
+    font-size: 2.8rem; /* Larger title */
+    font-weight: bold;
+    margin-bottom: 20px; /* Space below heading */
+}
+
+.about-section p {
+    font-size: 1.5rem; /* Larger text for readability */
+    line-height: 1.8; /* Better text spacing */
+    max-width: 800px; /* Limit text width for balanced design */
+    margin: 0 auto; /* Center the text */
+}
+
+/* Footer */
+.footer {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Button Hover Effect */
+.btn-success:hover {
+    background-color: #34d058; /* Highlight effect */
+    box-shadow: 0px 4px 10px rgba(0, 255, 0, 0.3); /* Subtle glow effect */
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .intro-section h1 {
+        font-size: 2rem;
+    }
+
+    .intro-section p {
+        font-size: 1rem;
+    }
+}
+
+/* Image Styling */
+.test-logo-right {
+    width: 100%; /* Ensure responsiveness */
+    max-width: 900px; /* Constrain the maximum width */
+    height: auto; /* Maintain aspect ratio */
+    margin-right: 10px; /* Add spacing from the edge */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth interactions */
+}
+
+/* Hover Effect */
+.test-logo-right:hover {
+    transform: scale(1.05); /* Slight zoom effect */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Subtle shadow on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .test-logo-right {
+        max-width: 180px; /* Reduce size for smaller screens */
+        margin-right: 0; /* Remove margin for compact layouts */
+    }
+}
